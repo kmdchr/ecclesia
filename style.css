@@ -73,6 +73,8 @@
 .d2025:hover { color: white; transition-duration: 0.3s; transition-timing-function: ease; transition-delay: 0.1s;}
 .d2026 { font-size: 16px; padding-left: 0; }
 .d2026:hover { color: white; transition-duration: 0.3s; transition-timing-function: ease; transition-delay: 0.1s;}
+.d2027 { font-size: 16px; padding-left: 0; }
+.d2027:hover { color: white; transition-duration: 0.3s; transition-timing-function: ease; transition-delay: 0.1s;}
 
 /*kmdchr-stor*/
 .stor { width: 100%; height: auto; margin-top: 20px; padding: 10px;}
